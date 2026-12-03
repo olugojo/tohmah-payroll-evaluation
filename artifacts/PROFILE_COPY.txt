@@ -1,0 +1,9 @@
+PROJECT: Synthetic Payroll Forecasting and Risk Evaluation
+
+Built a reproducible Python evaluation project using pandas and scikit-learn on 1,920 synthetic company-months across 40 fictional companies. Compared previous-month and rolling-average baselines with a validation-selected ridge_alpha_0.1 model using chronological splits; evaluated 480 held-out company-months with MAE 309,164.91 and RMSE 477,122.63 in synthetic NGN.
+
+Evaluated fixed payroll-review rules on 1,000 generated scenarios, reporting precision 44.6%, recall 72.7%, false positives and missed issues. These are synthetic benchmark results, not production fraud accuracy.
+
+Existing TOHMAH Payroll description: Integrated Gemini for read-only assistance; implemented rule-based payroll risk checks and historical-average forecasting using Python FastAPI and PostgreSQL. The separate evaluation project demonstrates model training; it is not deployed inside the payroll app.
+
+Use only after you can explain the code and reproduce the run. Add a public repository URL after publication. Do not claim RAG, neural-network training, real customer scale or independently labelled fraud data. Confirmed fellowship details: Learn2Earn — AI Engineering Fellow — July 2026–Present. Use these consistently across your CV and LinkedIn.

@@ -1,0 +1,10 @@
+{
+  "unit_tests": 21,
+  "unit_tests_passed": true,
+  "repeated_run_identical": true,
+  "charts_visually_inspected": true,
+  "production_data_used": false,
+  "api_keys_required": false,
+  "remote_ci_run": false,
+  "synthetic_mae_improvement_vs_rolling_mean_pct": 51.97887445796875
+}

@@ -1,0 +1,36 @@
+LINKEDIN HEADLINE
+AI Engineering Fellow | Python, FastAPI & PostgreSQL | Applied LLM Integration
+
+ABOUT
+I am an AI Engineering Fellow at Learn2Earn, developing practical skills in Python, backend systems and applied AI. My project work includes TOHMAH Payroll, a multi-company payroll and workforce application using React, FastAPI and PostgreSQL, with Gemini-powered read-only assistance.
+
+I focus on making AI features useful and inspectable: validating inputs, enforcing company access, handling API failures and distinguishing programmed rules from trained models. My payroll risk review uses explainable checks and human investigation rather than treating alerts as proof of fraud.
+
+My separate synthetic payroll evaluation project demonstrates data preparation, chronological model evaluation, forecasting baselines and scikit-learn model training. Its reports include per-example predictions, errors and documented limitations. All benchmark data is fictional; the results are not claims about production fraud accuracy.
+
+I am seeking opportunities to strengthen my machine-learning and evaluation skills while contributing to reliable AI-enabled applications.
+
+CONFIRMED EXPERIENCE HEADING
+Learn2Earn | AI Engineering Fellow | July 2026–Present
+
+Experience descriptions must reflect actual fellowship activities. Place the following project bullets under Selected Projects unless the work was genuinely completed as part of the fellowship. Do not invent coursework, mentors, certificates or responsibilities.
+
+SELECTED PROJECT: TOHMAH PAYROLL
+- Built a multi-company payroll and workforce application with React, Python FastAPI and PostgreSQL, with separate developer, HR and employee access.
+- Integrated Gemini for read-only explanations and workflow assistance; kept deterministic payroll logic and access controls in backend code.
+- Implemented rule-based payroll risk review, recorded investigation decisions and company-scoped PDF/CSV payroll statements.
+- Used historical-average payroll forecasting; salary disbursement remains a simulation and is not described as live banking.
+
+SELECTED PROJECT: SYNTHETIC PAYROLL FORECASTING AND RISK EVALUATION
+Use the measured wording in artifacts/PROFILE_COPY.txt after running the experiment and reviewing the code. Retain the synthetic-data qualification and identify the evaluation project separately from the deployed payroll application.
+
+FEATURED LINKS TO ADD AFTER PUBLICATION
+- Public evaluation repository: insert the actual URL after publication.
+- Reproducible results: link the repository's artifacts/report.md.
+- TOHMAH Payroll demo: https://enterprise-payroll.onrender.com
+- Private payroll code: do not claim public access; use the safe evaluation repository as inspectable Python evidence.
+
+SKILLS TO SUPPORT WITH THIS PROJECT
+Python; pandas; scikit-learn; data validation; time-based evaluation; regression baselines; MAE/RMSE; precision/recall; error analysis; automated testing.
+
+Do not list RAG or neural networks as implemented project capabilities. Do not claim that this code was written without AI assistance, that synthetic companies are customers, or that newly trained models are deployed in the payroll app. Read docs/INTERVIEW_GUIDE.md and reproduce the outputs before using the metrics in applications.
